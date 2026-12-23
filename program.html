@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our-Library | Seek Educational Institute</title>
+
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial;
+}
+
+/* Navigation Bar */
+
+nav {
+    background: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 40px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Logo */
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-area img {
+    height: 65px;
+    width: auto;
+}
+
+.logo-area h1 {
+    font-size: 28px;
+    color: #0c1739;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+/* Main Menu */
+
+.menu {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    align-items: center;
+}
+
+.menu li {
+    position: relative;
+}
+
+.menu li > a {
+    text-decoration: none;
+    color: #1a1a1a;
+    font-weight: 600;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.menu li > a:hover,
+.menu li > a.active {
+    color: #c9a227;
+    border-bottom: 2px solid #c9a227;
+    padding-bottom: 4px;
+}
+
+/* Admission-open Button */
+
+.menu li > a.admission-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #d4af37, #b8941f);
+    color: #ffffff;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+    box-shadow: 0 4px 10px rgba(212,175,55,0.4);
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.menu li > a.admission-btn:hover {
+    background: linear-gradient(135deg, #b8941f, #d4af37);
+    color: #ffffff;
+    border: none;
+    padding: 10px 16px;
+}
+
+/* Gallery Dropdown */
+
+.dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #ffffff;
+    min-width: 220px;
+    list-style: none;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    border-radius: 8px;
+    padding: 10px 0;
+    z-index: 1001;
+}
+
+.dropdown li {
+    width: 100%;
+}
+
+.menu .dropdown li a {
+    display: block;
+    padding: 12px 18px;
+    font-size: 15px;
+    color: #1a1a1a;
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+}
+
+.menu .dropdown li a:hover {
+    background: #f5f0df;
+    color: #c9a227;
+    padding: 12px 18px;
+    border: none;
+}
+
+/* Dropdown Show on Hover */
+
+.menu li:hover > .dropdown {
+    display: block;
+}
+
+/* Responsive Design */
+
+@media (max-width: 1000px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+        padding: 15px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .logo-area h1 {
+        font-size: 21px;
+    }
+
+}
+.header{background:#0a2342;padding:30px 5%;color:white;display:flex;justify-content:space-between;flex-wrap:wrap;}
+.header h1{color:#e8c765;font-size:38px;}
+.btn{background:#e8c765;color:#0a2342;padding:8px 16px;border-radius:6px;font-weight:700;text-decoration:none;display:inline-block;margin:5px;}
+.section{padding:25px 5%;}
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;}
+.card{background:white;border:1.5px solid #e8c765;border-radius:10px;padding:15px;}
+.card b{color:#0a2342;}
+.sub-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:10px;text-align:center;}
+.sub-item{background:#f5f1eb;padding:12px;border-radius:8px;}
+.activities{background:#0a2342;color:#e8c765;padding:10px;text-align:center;margin-top:20px;}
+.details{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:15px;margin-top:15px;}
+.details-card{background:white;padding:15px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);}
+.pro-footer{background:#b8941f;color:white;padding:35px 5%;}
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+<nav>
+
+    <div class="logo-area">
+
+        <img src="WhatsApp Image 2026-10-12 at 6.07.40 PM.jpeg"
+        alt="Seeks Educational Institute Logo">
+
+        <h1>Seeks Educational Institute</h1>
+
+    </div>
+
+    <ul class="menu">
+
+
+
+<li><a href="index.html" class="active">Home</a></li>
+<li><a href="about.html">About</a>
+<ul class="dropdown">
+<li><a href="Our-History.html">Our-History</a></li>
+<li><a href="Our-Mission">Our-Mission</a></li>
+<li><a href="Our-Staff">Our-Staff</a></li>
+<li><a href="Our-Investers">Our Invester</a></li>
+
+</li>
+</li>
+</ul>
+</li>
+<li><a href="admission.html">Admissions</a></li>
+<li><a href="program.html">Programs</a>
+<ul class="dropdown">
+<li><a href="Early-Years.html">Early-Years</a></li>
+<li><a href="Middle-classes.html">Middle</a></li>
+<li><a href="Primary-Classes.html">Primary</a></li>
+<li><a href="High-Classes.html">High</a></li>
+</li>
+</li>
+</ul>
+
+<li><a href="gallery.html">Gallery ▼</a>
+<ul class="dropdown">
+<li><a href="Sports-Day.html">Sports-Day</a></li>
+<li><a href="Annual-Function.html">Annual-Function</a></li>
+<li><a href="Teachers-Day.html">Teachers-Day</a></li>
+<li><a href="Class-Room-Activities.html">Class-Room-Activities</a></li>
+<li><a href="Our-Toppers.html">Our-Toppers</a></li>
+<li><a href="National-Days.html">National-Days</a></li>
+<li><a href="Our-Library.html">Our-Library</a></li>
+<li><a href="Learning-in-Classroom.html">Learning-in-Classroom</a></li>
+<li><a href="School-Building.html">School-Building</a></li>
+<li><a href="School-Trip.html">School-Trip</a></li>
+            </ul>
+
+                   </li>
+
+        <li>
+            <a href="contact.html">Contact</a>
+        </li>
+
+        <!-- Admission Button -->
+
+        <li>
+            <a href="admission-open.html" class="admission-btn">
+                Admission-open
+            </a>
+        </li>
+
+    </ul>
+</nav>
+
+<!-- Navigation End -->
+
+<br><br>
+<div class="header">
+<div>
+<h1>Explore Our Programs</h1>
+<p>Nurturing Curious Minds from Early-Years to Grade 12</p>
+<br>
+</div>
+<img src="pexels-freestockpro-12960389.jpg" style="width:320px;border-radius:8px;">
+</div>
+
+<div class="section">
+<h2 style="text-align:center;color:#0a2342;margin-bottom:15px;">Classes by Grade Level</h2>
+<div class="grid4">
+<div class="card"><center><img src="download (4).jpg"style="width: 120px;border-radius:4px;"><h3>Early-Years</h3><p>Pre-K to KG . Ages 3-5</p><p>. Foundational literacy<br>. Play-based learning<br>. Social development</p></center></div>
+<div class="card"><center><img src="images (3).jpg"style="width: 120px;border-radius:4px;"><h3>Middle</h3><p>Grades 1-5 . Ages 6-10</p><p>. Core academics<br>. Hands-on projects<br>. Character building</p></center></div>
+<div class="card"><center><img src="images (2).jpg"style="width: 120px;border-radius:4px;"><h3>Primary</h3><p>Grades 6-8 . Ages 11-13</p><p>. Advanced STEM<br>. Critical thinking<br>. Clubs & extracurriculars</p></center></div>
+<div class="card"><center><img src="images (1).png"style="width: 120px;border-radius:4px;"><h3>High</h3><p>Grades 9-12 . Ages 14-18</p><p>. College preparatory<br>. AP & electives<br>. Career guidance</p></center></div>
+</div>
+
+<h2 style="text-align:center;margin:25px 0 15px;color:#0a2342;">Subjects We Offer</h2>
+<div class="sub-grid">
+<div class="sub-item"><img src="images (3).png"style="width:30px;border-radius:4px;"><br><b>Mathematics</b></div>
+<div class="sub-item"><img src="images (4).png"style="width:30px;border-radius:4px;"><br><b>Science</b></div>
+<div class="sub-item"><img src="Second Language Activities and Printables for Kids - Homeschool of 1.jpg"style="width:30px;border-radius:4px;"><br><b>Language Arts</b></div>
+<div class="sub-item"><img src="images (6).jpg"style="width:30px;border-radius:4px;"><br><b>Social Studies</b></div>
+<div class="sub-item"><img src="images (1).png"style="width:30px;border-radius:4px;"><br><b>Computer</b></div>
+<div class="sub-item"><img src="images (7).jpg"style="width:30px;border-radius:4px;"><br><b>Art & Creativity</b></div>
+<div class="sub-item"><img src="images (5).png"style="width:30px;border-radius:4px;"><br><b>Physical Edu</b></div>
+<div class="sub-item"><img src="images (6).png"style="width:30px;border-radius:4px;"><br><b>Islamic Education</b></div>
+</div>
+
+<div class="activities"><h3>Activities & Classroom Hearing Activities</h3><p style="color:white;font-size:12px;">Enriching experiences beyond classroom to build skills, confidence & community</p></div>
+
+<div class="details">
+<div class="details-card"><h3><img src="images (8).jpg"style="width:30px;border-radius:4px;">Robotics Club</h3><p>Build and code robots, participate in STEM challenges, teamwork & problem solving</p><br><h3><img src="images (7).png"style="width:30px;border-radius:4px;">Curriculum</h3><p>✔ CBSE-Aligned<br>✔ Project-Based Learning<br>✔ STEM Modules<br>✔ Regular Assessments</p></div>
+<div class="details-card"><h3><img src="images (9).jpg"style="width:30px;border-radius:4px;"> Debating & Public Speaking</h3><p>Outdoor sensory learning, gardening, hearing/listening exercises</p><br><p><h3><img src="images (13).jpg"style="width:30px;border-radius:4px;"> School Hours: 8:00 AM - 3:00 PM<br>Extended Care: 3:00 PM - 5:30 PM<br><br><img src="images (11).jpg"style="width:30px;border-radius:4px;"> Annual Tuition: From 2,5000/year<br>Scholarships & Financial Aid Available</p></div>
+<div class="details-card"><h3><img src="images (10).jpg"style="width:30px;border-radius:4px;"> Labs & Classrooms</h3><p>Science Lab: Fully equipped<br>Computer Lab: 30+ workstations<br>Hearing evaluation</p><br><h3>Classroom Environment</h3><img src="pexels-kseniachernaya-8535233.jpg" style="width:100%;height:100px;object-fit:cover;border-radius:6px;margin-top:5px;"></div>
+</div>
+</div>
+
+<div style="background:#0a2342;text-align:center;padding:20px;">
+<h2 style="color:#e8c765;">Ready to Join Seeks Institute?</h2>
+<p style="color:white;">Admissions open for 2025-26</p>
+<br><a href="admission.html" class="btn">Apply Now</a>
+</div>
+<br>
+<footer class="pro-footer">
+<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:30px;">
+<div><h3 style="color:#0a2a5e;">SEEKS EDUCATIONAL INSTITUTE</h3><p style="font-size:13px;color:#fcfdfe;margin-top:8px;">Islamabad, Pakistan<br>Quality Education Since 2018</p></div>
+<div><h3>Connect With Us</h3>
+<a href="http://www.youtube.com/@SeekseducationalinstituteISB" target="_blank" ><i class="fa fa-youtube-play" aria-hidden="true"></i></a>
+<a href="https://whatsapp.com/channel/0029VbAnZGr9MF943Mqff02p"target="blank"><i class="fa fa-whatsapp" aria-hidden="true"></i></a>
+<a href="https://www.tiktok.com/@seeks.educational?is_from_webapp=1&sender_device=pc"><i class="fa fa-telegram" aria-hidden="true"></i></a>
+</div>
+
+<div><h3>Contact</h3><p style="font-size:13px;color:#f7f9fa;">+92 343 0075588<br>info:@seek.institiue.gmail.com
+</div>
+</div><br>
+
+<br>
+<div class="footer-bottom"><center><span>@ 2026 Seeks Educational Institute Islamabad. All Rights Reserved.</span><span>Privacy | Terms</span></center></div>
+</footer>
+</body>
+</html>
